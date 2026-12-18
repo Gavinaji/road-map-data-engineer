@@ -4,3 +4,5 @@ ROADMAP DATA engineer
 - belajar SQL
 - belajar github
 - belajar excel
+- bercita cita menjadi data engineer
+- kolaborasi dengan lebih banyak expert
