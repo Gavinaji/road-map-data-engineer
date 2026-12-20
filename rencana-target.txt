@@ -1,0 +1,6 @@
+Rencana Target Kerja
+
+- Data analyst
+- Data engineer
+  * pelajari data dan python
+- AI/ML engineer
