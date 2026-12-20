@@ -3,4 +3,6 @@ Rencana Target Kerja
 - Data analyst
 - Data engineer
   * pelajari data dan python
+  * pelajari SQL
+  * pelajari ML engineer
 - AI/ML engineer
